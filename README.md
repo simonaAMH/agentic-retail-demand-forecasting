@@ -18,13 +18,20 @@ The platform splits computational tasks efficiently based on cost, latency, and 
 ## 🚀 Quick Start & Operational Steps
 
 ### 1. Prerequisites & Environment Setup
-Clone the project repository and isolate dependencies within a clean Python 3.10 virtual environment:
+Clone the project repository and isolate dependencies within a clean Python 3.13 virtual environment:
 ```bash
 git clone <your-repository-url>
-cd agentic-ai
-python -m venv .venv
-source .venv/bin/activate  # On Windows use: .venv\Scripts\activate
-pip install -r requirements.txt
+cd agentic-retail-demand-forecasting
+
+On Windows:
+py -3.13 -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+
+On Linux/macOS:
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
 ### 2. Configure Local Secrets
